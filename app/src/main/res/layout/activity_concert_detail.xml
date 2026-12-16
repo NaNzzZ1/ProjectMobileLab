@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:fitsSystemWindows="true">
+
+    <ImageButton
+        android:id="@+id/btnBack"
+        android:layout_width="48dp" android:layout_height="48dp"
+        android:layout_margin="8dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Back" android:src="@drawable/ic_back" />
+
+    <ScrollView
+    android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/ivPoster"
+            android:layout_width="match_parent" android:layout_height="240dp"
+            android:contentDescription="Concert poster" android:scaleType="centerCrop" />
+
+        <TextView android:id="@+id/tvTitle"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvVenue"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:textColor="@color/text_secondary" />
+        <TextView android:id="@+id/tvCity"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/text_secondary" />
+        <TextView android:id="@+id/tvDate"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/primary" />
+        <TextView android:id="@+id/tvPrice"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:textSize="20sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvStock"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/text_secondary" />
+        <TextView android:id="@+id/tvDescription"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" />
+
+        <EditText
+            android:id="@+id/etQuantity"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_input" android:hint="Ticket quantity"
+            android:importantForAutofill="no" android:inputType="number"
+            android:paddingHorizontal="14dp" />
+
+        <Button
+            android:id="@+id/btnBuy"
+            android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="12dp" android:enabled="false" android:text="Buy Ticket" />
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="Venue Location"
+            android:textSize="18sp" android:textStyle="bold" />
+
+        <com.example.concertx.ui.TouchableFrameLayout
+            android:layout_width="match_parent" android:layout_height="260dp"
+            android:layout_marginTop="8dp">
+
+            <androidx.fragment.app.FragmentContainerView
+                android:id="@+id/map"
+                android:name="com.google.android.gms.maps.SupportMapFragment"
+                android:layout_width="match_parent" android:layout_height="match_parent" />
+        </com.example.concertx.ui.TouchableFrameLayout>
+    </LinearLayout>
+</ScrollView>
+</LinearLayout>

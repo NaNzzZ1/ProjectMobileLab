@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#6C3FD1</color>
+    <color name="primary_dark">#4B2A9B</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#1E1E24</color>
+    <color name="text_secondary">#6B6B76</color>
+    <color name="stroke">#D5D5DE</color>
+</resources>
