@@ -20,11 +20,6 @@ object ConcertApi {
         "jogja expo center" to Pair(-7.7956, 110.3865),
         "grand city convex" to Pair(-7.2575, 112.7521)
     )
-    private val LOCAL_POSTERS = mapOf(
-        1 to "poster1",
-        2 to "poster2",
-        3 to "poster3"
-    )
 
     private var queue: RequestQueue? = null
     private fun queue(ctx: Context): RequestQueue =
